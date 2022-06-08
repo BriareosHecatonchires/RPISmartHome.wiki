@@ -51,6 +51,10 @@ Download libraries using PIP
 
 ## Connect the Adafruit NeoPixel
 https://learn.adafruit.com/adafruit-neopixel-uberguide/basic-connections
+
+Setup CircuitPython
+https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi
+
 https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
 The point of having two NeoPixels is to quickly see the recent data range. Any other output can be used.
 
