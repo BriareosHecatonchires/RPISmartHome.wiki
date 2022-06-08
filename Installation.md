@@ -2,7 +2,8 @@
 https://www.pragmaticlinux.com/2021/08/raspberry-pi-headless-setup-with-the-raspberry-pi-imager/
 
 install
-libatlas-base-dev
+* libatlas-base-dev
+* python3-pyaudio
 
 ## Connect the BME280 sensor
 https://pypi.org/project/RPi.bme280/
