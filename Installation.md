@@ -41,6 +41,7 @@ Download libraries using PIP
 * meross_iot
 * asyncio
 * os
+* bokeh
 * numpy
 * pandas
 * board
