@@ -34,6 +34,7 @@ Download libraries using PIP
 smbus2
 bme280
 sqlite3
+meross_iot
 asyncio
 os
 numpy
