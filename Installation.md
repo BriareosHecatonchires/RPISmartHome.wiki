@@ -45,11 +45,14 @@ Download libraries using PIP
 * numpy
 * pandas
 * board
-* neopixel
+* rpi_ws281x 
+* adafruit-circuitpython-neopixel
+* blinka
 
 ## Connect the Adafruit NeoPixel
 https://learn.adafruit.com/adafruit-neopixel-uberguide/basic-connections
-The point of having NeoPixels is to quickly see the recent data range. Any other output can be used.
+https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
+The point of having two NeoPixels is to quickly see the recent data range. Any other output can be used.
 
 ## Set up Bokeh to generate charts of data
 https://docs.bokeh.org/en/latest/docs/first_steps/installation.html
