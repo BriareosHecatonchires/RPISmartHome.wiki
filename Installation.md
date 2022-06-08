@@ -31,16 +31,16 @@ id, date, temp, hpa, power, voltage, current
 
 ## Set up Python
 Download libraries using PIP
-smbus2
-RPi.bme280
-sqlite3
-meross_iot
-asyncio
-os
-numpy
-pandas
-board
-neopixel
+* smbus2
+* RPi.bme280
+* sqlite3
+* meross_iot
+* asyncio
+* os
+* numpy
+* pandas
+* board
+* neopixel
 
 ## Connect the Adafruit NeoPixel
 https://learn.adafruit.com/adafruit-neopixel-uberguide/basic-connections
