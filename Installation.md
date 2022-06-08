@@ -4,6 +4,9 @@ https://www.pragmaticlinux.com/2021/08/raspberry-pi-headless-setup-with-the-rasp
 ## Connect the BME280 sensor
 https://pypi.org/project/RPi.bme280/
 
+Currenly relies on Screen sessions
+(apt-get install screen)
+
 ## Set up your Meross smart plug
 www.meross.com
 Here the model used is MSS310 due to higher amp tolerance.
